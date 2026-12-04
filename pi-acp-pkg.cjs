@@ -14999,6 +14999,10 @@ var PiAcpSession = class {
   // when retry, compaction, or queued continuations run. The session-level prompt
   // completes only when `agent_settled` is emitted.
   inAgentLoop = false;
+  // Fallback settle timer: if agent_end is followed by no further agent/turn
+  // activity within the grace window (e.g. agent_settled lost or reordered),
+  // settle the pending turn so session/prompt can never hang forever.
+  settleFallbackTimer = null;
   // For ACP diff support: capture file contents before edit/write mutations,
   // then emit ToolCallContent {type:"diff"}. Compatible structured edit/write
   // events may need to be implemented in pi in the future.
@@ -15146,7 +15150,23 @@ var PiAcpSession = class {
     }
     await this.flushEmits();
   }
+  cancelSettleFallback() {
+    if (this.settleFallbackTimer) {
+      clearTimeout(this.settleFallbackTimer);
+      this.settleFallbackTimer = null;
+    }
+  }
+  scheduleSettleFallback() {
+    this.cancelSettleFallback();
+    this.settleFallbackTimer = setTimeout(() => {
+      this.settleFallbackTimer = null;
+      if (this.pendingTurn && !this.inAgentLoop) void this.settleTurn();
+    }, 2e3);
+    this.settleFallbackTimer.unref?.();
+  }
   async settleTurn() {
+    this.cancelSettleFallback();
+    if (!this.pendingTurn) return;
     await this.publishContextUsage();
     const reason = this.cancelRequested ? "cancelled" : "end_turn";
     this.pendingTurn?.resolve(reason);
@@ -15204,6 +15224,7 @@ var PiAcpSession = class {
   startTurn(t) {
     this.cancelRequested = false;
     this.inAgentLoop = false;
+    this.cancelSettleFallback();
     this.pendingTurn = { title: t.title, resolve: t.resolve, reject: t.reject };
     void this.maybeAutoTitle(t.title);
     this.emit({
@@ -15491,6 +15512,11 @@ var PiAcpSession = class {
       }
       case "agent_start": {
         this.inAgentLoop = true;
+        this.cancelSettleFallback();
+        break;
+      }
+      case "turn_start": {
+        this.cancelSettleFallback();
         break;
       }
       case "turn_end": {
@@ -15498,6 +15524,7 @@ var PiAcpSession = class {
       }
       case "agent_end": {
         this.inAgentLoop = false;
+        this.scheduleSettleFallback();
         break;
       }
       case "agent_settled": {
