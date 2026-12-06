@@ -33,9 +33,9 @@ var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__ge
   mod
 ));
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/isexe/windows.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/isexe/windows.js
 var require_windows = __commonJS({
-  "../../../tmp/tmp.RCUMXqQdtC/node_modules/isexe/windows.js"(exports2, module2) {
+  "../../tmp/tmp.onO3W6fIaX/node_modules/isexe/windows.js"(exports2, module2) {
     module2.exports = isexe;
     isexe.sync = sync;
     var fs = require("fs");
@@ -73,9 +73,9 @@ var require_windows = __commonJS({
   }
 });
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/isexe/mode.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/isexe/mode.js
 var require_mode = __commonJS({
-  "../../../tmp/tmp.RCUMXqQdtC/node_modules/isexe/mode.js"(exports2, module2) {
+  "../../tmp/tmp.onO3W6fIaX/node_modules/isexe/mode.js"(exports2, module2) {
     module2.exports = isexe;
     isexe.sync = sync;
     var fs = require("fs");
@@ -106,9 +106,9 @@ var require_mode = __commonJS({
   }
 });
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/isexe/index.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/isexe/index.js
 var require_isexe = __commonJS({
-  "../../../tmp/tmp.RCUMXqQdtC/node_modules/isexe/index.js"(exports2, module2) {
+  "../../tmp/tmp.onO3W6fIaX/node_modules/isexe/index.js"(exports2, module2) {
     var fs = require("fs");
     var core;
     if (process.platform === "win32" || global.TESTING_WINDOWS) {
@@ -161,9 +161,9 @@ var require_isexe = __commonJS({
   }
 });
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/which/which.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/which/which.js
 var require_which = __commonJS({
-  "../../../tmp/tmp.RCUMXqQdtC/node_modules/which/which.js"(exports2, module2) {
+  "../../tmp/tmp.onO3W6fIaX/node_modules/which/which.js"(exports2, module2) {
     var isWindows = process.platform === "win32" || process.env.OSTYPE === "cygwin" || process.env.OSTYPE === "msys";
     var path = require("path");
     var COLON = isWindows ? ";" : ":";
@@ -257,9 +257,9 @@ var require_which = __commonJS({
   }
 });
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/path-key/index.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/path-key/index.js
 var require_path_key = __commonJS({
-  "../../../tmp/tmp.RCUMXqQdtC/node_modules/path-key/index.js"(exports2, module2) {
+  "../../tmp/tmp.onO3W6fIaX/node_modules/path-key/index.js"(exports2, module2) {
     "use strict";
     var pathKey = (options = {}) => {
       const environment = options.env || process.env;
@@ -274,9 +274,9 @@ var require_path_key = __commonJS({
   }
 });
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/cross-spawn/lib/util/resolveCommand.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/cross-spawn/lib/util/resolveCommand.js
 var require_resolveCommand = __commonJS({
-  "../../../tmp/tmp.RCUMXqQdtC/node_modules/cross-spawn/lib/util/resolveCommand.js"(exports2, module2) {
+  "../../tmp/tmp.onO3W6fIaX/node_modules/cross-spawn/lib/util/resolveCommand.js"(exports2, module2) {
     "use strict";
     var path = require("path");
     var which = require_which();
@@ -320,9 +320,9 @@ var require_resolveCommand = __commonJS({
   }
 });
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/cross-spawn/lib/util/escape.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/cross-spawn/lib/util/escape.js
 var require_escape = __commonJS({
-  "../../../tmp/tmp.RCUMXqQdtC/node_modules/cross-spawn/lib/util/escape.js"(exports2, module2) {
+  "../../tmp/tmp.onO3W6fIaX/node_modules/cross-spawn/lib/util/escape.js"(exports2, module2) {
     "use strict";
     var metaCharsRegExp = /([()\][!^"`<>&|;, *?])/g;
     var lineBreakRegExp = /[\r\n]/;
@@ -378,17 +378,17 @@ var require_escape = __commonJS({
   }
 });
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/shebang-regex/index.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/shebang-regex/index.js
 var require_shebang_regex = __commonJS({
-  "../../../tmp/tmp.RCUMXqQdtC/node_modules/shebang-regex/index.js"(exports2, module2) {
+  "../../tmp/tmp.onO3W6fIaX/node_modules/shebang-regex/index.js"(exports2, module2) {
     "use strict";
     module2.exports = /^#!(.*)/;
   }
 });
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/shebang-command/index.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/shebang-command/index.js
 var require_shebang_command = __commonJS({
-  "../../../tmp/tmp.RCUMXqQdtC/node_modules/shebang-command/index.js"(exports2, module2) {
+  "../../tmp/tmp.onO3W6fIaX/node_modules/shebang-command/index.js"(exports2, module2) {
     "use strict";
     var shebangRegex = require_shebang_regex();
     module2.exports = (string4 = "") => {
@@ -406,9 +406,9 @@ var require_shebang_command = __commonJS({
   }
 });
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/cross-spawn/lib/util/readShebang.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/cross-spawn/lib/util/readShebang.js
 var require_readShebang = __commonJS({
-  "../../../tmp/tmp.RCUMXqQdtC/node_modules/cross-spawn/lib/util/readShebang.js"(exports2, module2) {
+  "../../tmp/tmp.onO3W6fIaX/node_modules/cross-spawn/lib/util/readShebang.js"(exports2, module2) {
     "use strict";
     var fs = require("fs");
     var shebangCommand = require_shebang_command();
@@ -434,9 +434,9 @@ var require_readShebang = __commonJS({
   }
 });
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/cross-spawn/lib/parse.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/cross-spawn/lib/parse.js
 var require_parse = __commonJS({
-  "../../../tmp/tmp.RCUMXqQdtC/node_modules/cross-spawn/lib/parse.js"(exports2, module2) {
+  "../../tmp/tmp.onO3W6fIaX/node_modules/cross-spawn/lib/parse.js"(exports2, module2) {
     "use strict";
     var path = require("path");
     var resolveCommand = require_resolveCommand();
@@ -510,9 +510,9 @@ var require_parse = __commonJS({
   }
 });
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/cross-spawn/lib/enoent.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/cross-spawn/lib/enoent.js
 var require_enoent = __commonJS({
-  "../../../tmp/tmp.RCUMXqQdtC/node_modules/cross-spawn/lib/enoent.js"(exports2, module2) {
+  "../../tmp/tmp.onO3W6fIaX/node_modules/cross-spawn/lib/enoent.js"(exports2, module2) {
     "use strict";
     var isWin = process.platform === "win32";
     function notFoundError(original, syscall) {
@@ -560,9 +560,9 @@ var require_enoent = __commonJS({
   }
 });
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/cross-spawn/index.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/cross-spawn/index.js
 var require_cross_spawn = __commonJS({
-  "../../../tmp/tmp.RCUMXqQdtC/node_modules/cross-spawn/index.js"(exports2, module2) {
+  "../../tmp/tmp.onO3W6fIaX/node_modules/cross-spawn/index.js"(exports2, module2) {
     "use strict";
     var cp = require("child_process");
     var parse3 = require_parse();
@@ -587,7 +587,7 @@ var require_cross_spawn = __commonJS({
   }
 });
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/classic/external.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/classic/external.js
 var external_exports = {};
 __export(external_exports, {
   $brand: () => $brand,
@@ -799,7 +799,7 @@ __export(external_exports, {
   xid: () => xid2
 });
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/core/index.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/core/index.js
 var core_exports2 = {};
 __export(core_exports2, {
   $ZodAny: () => $ZodAny,
@@ -1043,7 +1043,7 @@ __export(core_exports2, {
   version: () => version
 });
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/core/core.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/core/core.js
 var NEVER = Object.freeze({
   status: "aborted"
 });
@@ -1103,7 +1103,7 @@ function config(newConfig) {
   return globalConfig;
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/core/util.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/core/util.js
 var util_exports = {};
 __export(util_exports, {
   BIGINT_FORMAT_RANGES: () => BIGINT_FORMAT_RANGES,
@@ -1624,7 +1624,7 @@ var Class = class {
   }
 };
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/core/errors.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/core/errors.js
 var initializer = (inst, def) => {
   inst.name = "$ZodError";
   Object.defineProperty(inst, "_zod", {
@@ -1771,7 +1771,7 @@ function prettifyError(error40) {
   return lines.join("\n");
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/core/parse.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/core/parse.js
 var _parse = (_Err) => (schema, value, _ctx, _params) => {
   const ctx = _ctx ? Object.assign(_ctx, { async: false }) : { async: false };
   const result = schema._zod.run({ value, issues: [] }, ctx);
@@ -1823,7 +1823,7 @@ var _safeParseAsync = (_Err) => async (schema, value, _ctx) => {
 };
 var safeParseAsync = /* @__PURE__ */ _safeParseAsync($ZodRealError);
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/core/regexes.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/core/regexes.js
 var regexes_exports = {};
 __export(regexes_exports, {
   _emoji: () => _emoji,
@@ -1936,7 +1936,7 @@ var _undefined = /undefined/i;
 var lowercase = /^[^A-Z]*$/;
 var uppercase = /^[^a-z]*$/;
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/core/checks.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/core/checks.js
 var $ZodCheck = /* @__PURE__ */ $constructor("$ZodCheck", (inst, def) => {
   var _a;
   inst._zod ?? (inst._zod = {});
@@ -2474,7 +2474,7 @@ var $ZodCheckOverwrite = /* @__PURE__ */ $constructor("$ZodCheckOverwrite", (ins
   };
 });
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/core/doc.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/core/doc.js
 var Doc = class {
   constructor(args = []) {
     this.content = [];
@@ -2510,14 +2510,14 @@ var Doc = class {
   }
 };
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/core/versions.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/core/versions.js
 var version = {
   major: 4,
   minor: 0,
   patch: 0
 };
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/core/schemas.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/core/schemas.js
 var $ZodType = /* @__PURE__ */ $constructor("$ZodType", (inst, def) => {
   var _a;
   inst ?? (inst = {});
@@ -4144,7 +4144,7 @@ function handleRefineResult(result, payload, input2, inst) {
   }
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/index.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/index.js
 var locales_exports = {};
 __export(locales_exports, {
   ar: () => ar_default,
@@ -4188,7 +4188,7 @@ __export(locales_exports, {
   zhTW: () => zh_TW_default
 });
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/ar.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/ar.js
 var error = () => {
   const Sizable = {
     string: { unit: "\u062D\u0631\u0641", verb: "\u0623\u0646 \u064A\u062D\u0648\u064A" },
@@ -4305,7 +4305,7 @@ function ar_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/az.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/az.js
 var error2 = () => {
   const Sizable = {
     string: { unit: "simvol", verb: "olmal\u0131d\u0131r" },
@@ -4421,7 +4421,7 @@ function az_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/be.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/be.js
 function getBelarusianPlural(count, one, few, many) {
   const absCount = Math.abs(count);
   const lastDigit = absCount % 10;
@@ -4586,7 +4586,7 @@ function be_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/ca.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/ca.js
 var error4 = () => {
   const Sizable = {
     string: { unit: "car\xE0cters", verb: "contenir" },
@@ -4706,7 +4706,7 @@ function ca_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/cs.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/cs.js
 var error5 = () => {
   const Sizable = {
     string: { unit: "znak\u016F", verb: "m\xEDt" },
@@ -4842,7 +4842,7 @@ function cs_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/de.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/de.js
 var error6 = () => {
   const Sizable = {
     string: { unit: "Zeichen", verb: "zu haben" },
@@ -4959,7 +4959,7 @@ function de_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/en.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/en.js
 var parsedType = (data) => {
   const t = typeof data;
   switch (t) {
@@ -5077,7 +5077,7 @@ function en_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/eo.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/eo.js
 var parsedType2 = (data) => {
   const t = typeof data;
   switch (t) {
@@ -5194,7 +5194,7 @@ function eo_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/es.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/es.js
 var error9 = () => {
   const Sizable = {
     string: { unit: "caracteres", verb: "tener" },
@@ -5312,7 +5312,7 @@ function es_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/fa.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/fa.js
 var error10 = () => {
   const Sizable = {
     string: { unit: "\u06A9\u0627\u0631\u0627\u06A9\u062A\u0631", verb: "\u062F\u0627\u0634\u062A\u0647 \u0628\u0627\u0634\u062F" },
@@ -5435,7 +5435,7 @@ function fa_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/fi.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/fi.js
 var error11 = () => {
   const Sizable = {
     string: { unit: "merkki\xE4", subject: "merkkijonon" },
@@ -5558,7 +5558,7 @@ function fi_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/fr.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/fr.js
 var error12 = () => {
   const Sizable = {
     string: { unit: "caract\xE8res", verb: "avoir" },
@@ -5675,7 +5675,7 @@ function fr_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/fr-CA.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/fr-CA.js
 var error13 = () => {
   const Sizable = {
     string: { unit: "caract\xE8res", verb: "avoir" },
@@ -5793,7 +5793,7 @@ function fr_CA_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/he.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/he.js
 var error14 = () => {
   const Sizable = {
     string: { unit: "\u05D0\u05D5\u05EA\u05D9\u05D5\u05EA", verb: "\u05DC\u05DB\u05DC\u05D5\u05DC" },
@@ -5911,7 +5911,7 @@ function he_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/hu.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/hu.js
 var error15 = () => {
   const Sizable = {
     string: { unit: "karakter", verb: "legyen" },
@@ -6029,7 +6029,7 @@ function hu_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/id.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/id.js
 var error16 = () => {
   const Sizable = {
     string: { unit: "karakter", verb: "memiliki" },
@@ -6146,7 +6146,7 @@ function id_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/it.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/it.js
 var error17 = () => {
   const Sizable = {
     string: { unit: "caratteri", verb: "avere" },
@@ -6264,7 +6264,7 @@ function it_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/ja.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/ja.js
 var error18 = () => {
   const Sizable = {
     string: { unit: "\u6587\u5B57", verb: "\u3067\u3042\u308B" },
@@ -6380,7 +6380,7 @@ function ja_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/kh.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/kh.js
 var error19 = () => {
   const Sizable = {
     string: { unit: "\u178F\u17BD\u17A2\u1780\u17D2\u179F\u179A", verb: "\u1782\u17BD\u179A\u1798\u17B6\u1793" },
@@ -6498,7 +6498,7 @@ function kh_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/ko.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/ko.js
 var error20 = () => {
   const Sizable = {
     string: { unit: "\uBB38\uC790", verb: "to have" },
@@ -6620,7 +6620,7 @@ function ko_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/mk.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/mk.js
 var error21 = () => {
   const Sizable = {
     string: { unit: "\u0437\u043D\u0430\u0446\u0438", verb: "\u0434\u0430 \u0438\u043C\u0430\u0430\u0442" },
@@ -6739,7 +6739,7 @@ function mk_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/ms.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/ms.js
 var error22 = () => {
   const Sizable = {
     string: { unit: "aksara", verb: "mempunyai" },
@@ -6856,7 +6856,7 @@ function ms_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/nl.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/nl.js
 var error23 = () => {
   const Sizable = {
     string: { unit: "tekens" },
@@ -6974,7 +6974,7 @@ function nl_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/no.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/no.js
 var error24 = () => {
   const Sizable = {
     string: { unit: "tegn", verb: "\xE5 ha" },
@@ -7091,7 +7091,7 @@ function no_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/ota.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/ota.js
 var error25 = () => {
   const Sizable = {
     string: { unit: "harf", verb: "olmal\u0131d\u0131r" },
@@ -7209,7 +7209,7 @@ function ota_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/ps.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/ps.js
 var error26 = () => {
   const Sizable = {
     string: { unit: "\u062A\u0648\u06A9\u064A", verb: "\u0648\u0644\u0631\u064A" },
@@ -7332,7 +7332,7 @@ function ps_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/pl.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/pl.js
 var error27 = () => {
   const Sizable = {
     string: { unit: "znak\xF3w", verb: "mie\u0107" },
@@ -7450,7 +7450,7 @@ function pl_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/pt.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/pt.js
 var error28 = () => {
   const Sizable = {
     string: { unit: "caracteres", verb: "ter" },
@@ -7567,7 +7567,7 @@ function pt_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/ru.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/ru.js
 function getRussianPlural(count, one, few, many) {
   const absCount = Math.abs(count);
   const lastDigit = absCount % 10;
@@ -7732,7 +7732,7 @@ function ru_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/sl.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/sl.js
 var error30 = () => {
   const Sizable = {
     string: { unit: "znakov", verb: "imeti" },
@@ -7850,7 +7850,7 @@ function sl_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/sv.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/sv.js
 var error31 = () => {
   const Sizable = {
     string: { unit: "tecken", verb: "att ha" },
@@ -7969,7 +7969,7 @@ function sv_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/ta.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/ta.js
 var error32 = () => {
   const Sizable = {
     string: { unit: "\u0B8E\u0BB4\u0BC1\u0BA4\u0BCD\u0BA4\u0BC1\u0B95\u0BCD\u0B95\u0BB3\u0BCD", verb: "\u0B95\u0BCA\u0BA3\u0BCD\u0B9F\u0BBF\u0BB0\u0BC1\u0B95\u0BCD\u0B95 \u0BB5\u0BC7\u0BA3\u0BCD\u0B9F\u0BC1\u0BAE\u0BCD" },
@@ -8087,7 +8087,7 @@ function ta_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/th.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/th.js
 var error33 = () => {
   const Sizable = {
     string: { unit: "\u0E15\u0E31\u0E27\u0E2D\u0E31\u0E01\u0E29\u0E23", verb: "\u0E04\u0E27\u0E23\u0E21\u0E35" },
@@ -8205,7 +8205,7 @@ function th_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/tr.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/tr.js
 var parsedType3 = (data) => {
   const t = typeof data;
   switch (t) {
@@ -8321,7 +8321,7 @@ function tr_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/ua.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/ua.js
 var error35 = () => {
   const Sizable = {
     string: { unit: "\u0441\u0438\u043C\u0432\u043E\u043B\u0456\u0432", verb: "\u043C\u0430\u0442\u0438\u043C\u0435" },
@@ -8439,7 +8439,7 @@ function ua_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/ur.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/ur.js
 var error36 = () => {
   const Sizable = {
     string: { unit: "\u062D\u0631\u0648\u0641", verb: "\u06C1\u0648\u0646\u0627" },
@@ -8557,7 +8557,7 @@ function ur_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/vi.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/vi.js
 var error37 = () => {
   const Sizable = {
     string: { unit: "k\xFD t\u1EF1", verb: "c\xF3" },
@@ -8674,7 +8674,7 @@ function vi_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/zh-CN.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/zh-CN.js
 var error38 = () => {
   const Sizable = {
     string: { unit: "\u5B57\u7B26", verb: "\u5305\u542B" },
@@ -8791,7 +8791,7 @@ function zh_CN_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/locales/zh-TW.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/locales/zh-TW.js
 var error39 = () => {
   const Sizable = {
     string: { unit: "\u5B57\u5143", verb: "\u64C1\u6709" },
@@ -8909,7 +8909,7 @@ function zh_TW_default() {
   };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/core/registries.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/core/registries.js
 var $output = /* @__PURE__ */ Symbol("ZodOutput");
 var $input = /* @__PURE__ */ Symbol("ZodInput");
 var $ZodRegistry = class {
@@ -8959,7 +8959,7 @@ function registry() {
 }
 var globalRegistry = /* @__PURE__ */ registry();
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/core/api.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/core/api.js
 function _string(Class2, params) {
   return new Class2({
     type: "string",
@@ -9817,7 +9817,7 @@ function _stringFormat(Class2, format, fnOrRegex, _params = {}) {
   return inst;
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/core/function.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/core/function.js
 var $ZodFunction = class {
   constructor(def) {
     this._def = def;
@@ -9887,7 +9887,7 @@ function _function(params) {
   });
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/core/to-json-schema.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/core/to-json-schema.js
 var JSONSchemaGenerator = class {
   constructor(params) {
     this.counter = 0;
@@ -10654,10 +10654,10 @@ function isTransforming(_schema, _ctx) {
   throw new Error(`Unknown schema type: ${def.type}`);
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/core/json-schema.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/core/json-schema.js
 var json_schema_exports = {};
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/classic/iso.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/classic/iso.js
 var iso_exports = {};
 __export(iso_exports, {
   ZodISODate: () => ZodISODate,
@@ -10698,7 +10698,7 @@ function duration2(params) {
   return _isoDuration(ZodISODuration, params);
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/classic/errors.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/classic/errors.js
 var initializer2 = (inst, issues) => {
   $ZodError.init(inst, issues);
   inst.name = "ZodError";
@@ -10732,13 +10732,13 @@ var ZodRealError = $constructor("ZodError", initializer2, {
   Parent: Error
 });
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/classic/parse.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/classic/parse.js
 var parse2 = /* @__PURE__ */ _parse(ZodRealError);
 var parseAsync2 = /* @__PURE__ */ _parseAsync(ZodRealError);
 var safeParse2 = /* @__PURE__ */ _safeParse(ZodRealError);
 var safeParseAsync2 = /* @__PURE__ */ _safeParseAsync(ZodRealError);
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/classic/schemas.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/classic/schemas.js
 var ZodType = /* @__PURE__ */ $constructor("ZodType", (inst, def) => {
   $ZodType.init(inst, def);
   inst.def = def;
@@ -11675,7 +11675,7 @@ function preprocess(fn, schema) {
   return pipe(transform(fn), schema);
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/classic/compat.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/classic/compat.js
 var ZodIssueCode = {
   invalid_type: "invalid_type",
   too_big: "too_big",
@@ -11698,7 +11698,7 @@ function getErrorMap() {
   return config().customError;
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/classic/coerce.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/classic/coerce.js
 var coerce_exports = {};
 __export(coerce_exports, {
   bigint: () => bigint3,
@@ -11723,10 +11723,10 @@ function date4(params) {
   return _coercedDate(ZodDate, params);
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/zod/v4/classic/external.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/zod/v4/classic/external.js
 config(en_default());
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/@agentclientprotocol/sdk/dist/schema/index.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/@agentclientprotocol/sdk/dist/schema/index.js
 var AGENT_METHODS = {
   initialize: "initialize",
   authenticate: "authenticate",
@@ -11774,7 +11774,7 @@ var CLIENT_METHODS = {
   elicitation_complete: "elicitation/complete"
 };
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/@agentclientprotocol/sdk/dist/schema-deserialize.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/@agentclientprotocol/sdk/dist/schema-deserialize.js
 var skippedItem = /* @__PURE__ */ Symbol("skippedItem");
 function defaultOnError(schema, fallback) {
   return schema.catch(fallback);
@@ -11795,7 +11795,7 @@ function vecSkipError(itemSchema) {
   return external_exports.array(itemSchema.catch(skippedItem)).transform((items) => items.filter((item) => item !== skippedItem));
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/@agentclientprotocol/sdk/dist/schema/zod.gen.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/@agentclientprotocol/sdk/dist/schema/zod.gen.js
 var zRequestId = union([number2(), string2()]).nullable();
 var zSessionId = string2();
 var zWriteTextFileRequest = object({
@@ -13336,7 +13336,7 @@ var zCancelRequestNotification = object({
   _meta: record(string2(), unknown()).nullish()
 });
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/@agentclientprotocol/sdk/dist/stream.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/@agentclientprotocol/sdk/dist/stream.js
 function ndJsonStream(output2, input2) {
   const textEncoder = new TextEncoder();
   const textDecoder = new TextDecoder();
@@ -13401,7 +13401,7 @@ function ndJsonStream(output2, input2) {
   return { readable, writable };
 }
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/@agentclientprotocol/sdk/dist/acp.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/@agentclientprotocol/sdk/dist/acp.js
 function emptyObjectResponse(response) {
   return response ?? {};
 }
@@ -14140,7 +14140,7 @@ var RequestError = class _RequestError extends Error {
   }
 };
 
-// ../../../tmp/tmp.RCUMXqQdtC/node_modules/pi-acp/dist/index.js
+// ../../tmp/tmp.onO3W6fIaX/node_modules/pi-acp/dist/index.js
 var import_fs = require("fs");
 var import_path = require("path");
 var import_child_process = require("child_process");
@@ -14168,6 +14168,13 @@ var import_path9 = require("path");
 var import_child_process2 = require("child_process");
 var import_url = require("url");
 var import_meta = {};
+var ACP_LEGAL_STOP_REASONS = /* @__PURE__ */ new Set([
+  "end_turn",
+  "max_tokens",
+  "max_turn_requests",
+  "refusal",
+  "cancelled"
+]);
 var PI_SETUP_METHOD_ID = "pi_terminal_login";
 function getAuthMethods(opts) {
   const supportsTerminalAuthMeta = opts?.supportsTerminalAuthMeta ?? true;
@@ -15054,6 +15061,10 @@ var PiAcpSession = class {
   // settleTurn() reported every such turn as a normal end_turn and
   // the error was invisible to the client.
   turnError = null;
+  // Last terminal error text of the settled turn (provider error原文).
+  // Kept after settleTurn() clears turnError so the prompt handler can put
+  // it into the JSON-RPC error message it throws for a failed turn.
+  lastTurnError = null;
   turnEmpty = false;
   // pi auto-retry lifecycle (piAcp.retryLifecycle): pi pauses the run for
   // the backoff window, so the turn must not be reported as finished while a
@@ -15280,6 +15291,7 @@ var PiAcpSession = class {
       });
       await this.flushEmits();
       this.turnError = null;
+      this.lastTurnError = this.retryLastError ?? text;
       this.retryPending = false;
       this.pendingTurn?.resolve("error");
       this.pendingTurn = null;
@@ -15297,6 +15309,7 @@ var PiAcpSession = class {
     }
     const errorText = !this.cancelRequested ? this.turnError : null;
     this.turnError = null;
+    this.lastTurnError = errorText;
     if (errorText) {
       this.emit({
         sessionUpdate: "agent_message_chunk",
@@ -16891,7 +16904,20 @@ ${JSON.stringify(stats, null, 2)}`;
       }
     }
     const result = await session.prompt(message, images, promptToSessionTitle(params.prompt) ?? void 0);
-    const stopReason = result === "error" && session.wasCancelRequested() ? "cancelled" : result;
+    if (result === "error") {
+      if (session.wasCancelRequested()) {
+        return { stopReason: "cancelled" };
+      }
+      const detail = session.lastTurnError || "Pi agent ended with an error (no details).";
+      throw RequestError.internalError({ stopReason: "error" }, detail);
+    }
+    const stopReason = result === "empty" ? "end_turn" : result;
+    if (!ACP_LEGAL_STOP_REASONS.has(stopReason)) {
+      throw RequestError.internalError(
+        { stopReason },
+        `pi-acp produced invalid stopReason ${JSON.stringify(stopReason)}`
+      );
+    }
     return { stopReason };
   }
   async cancel(params) {
